@@ -63,3 +63,11 @@ details > summary { cursor: pointer; font-weight: 700; }
   #lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; margin-top: 12px; }
   #lista .card { margin: 0; }
 }
+
+/* Vendas encerradas: aviso por cima da loja */
+#encerrado { position: fixed; inset: 0; z-index: 10; overflow-y: auto; background: #faf7f2f2; text-align: center; padding: 32px 16px; }
+#encerrado h1 { font-size: 2rem; color: #b5462b; }
+#encerrado p { font-size: 1.2rem; margin: 0 0 20px; }
+.fotos-fim { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; max-width: 480px; margin: 0 auto; }
+.fotos-fim img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 12px; }
+@media (min-width: 900px) { .fotos-fim { grid-template-columns: repeat(4, 1fr); max-width: 1100px; } }
